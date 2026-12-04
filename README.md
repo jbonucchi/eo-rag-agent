@@ -54,3 +54,11 @@ eo-rag-agent/
 “Check the energy balance using the sample dataset”
 
 “What quality flags should I use for AmeriFlux heat flux data?”
+
+## Notes
+
+First run downloads the embedding model and the language model.
+
+The agent currently uses simple keyword matching to decide when to call a tool.
+
+Sample flux data can be regenerated from the notebook if needed.
